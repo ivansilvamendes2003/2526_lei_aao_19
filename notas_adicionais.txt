@@ -1,0 +1,4 @@
+Submeter a implementação de algoritmos heurísticos para a resolução do KP
+sendo obrigatoriamente dois (no mínimo) de cada tipo, considerando os seguintes tipos de heurísticas:
+    Construtivas
+    Pesquisa local ou de melhoramento
