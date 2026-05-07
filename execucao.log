@@ -1,0 +1,36 @@
+2026-05-07 17:21:42,073 - INFO - Iniciando algoritmo Guloso por Razão Valor/Peso
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Smartwatch
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Disco Externo
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Auriculares
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Consola Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Relógio de Pulso
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Tablet
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Drone Compacto
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Telemóvel
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Câmara Fotográfica
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Monitor Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Power Bank
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Kit Ferramentas
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Coluna Bluetooth
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Livro Técnico
+2026-05-07 17:21:42,073 - INFO - Valor final obtido: 2100
+2026-05-07 17:21:42,073 - INFO - Iniciando algoritmo Guloso por Valor Absoluto
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Drone Compacto
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Consola Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Monitor Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Câmara Fotográfica
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Tablet
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Relógio de Pulso
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Kit Ferramentas
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Smartwatch
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Disco Externo
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Telemóvel
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Coluna Bluetooth
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Power Bank
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Auriculares
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Livro Técnico
+2026-05-07 17:21:42,073 - INFO - Iniciando Pesquisa Local por Troca (Swap)
+2026-05-07 17:21:42,074 - INFO - Troca realizada: Sai Auriculares | Entra Power Bank
+2026-05-07 17:21:42,074 - INFO - Iniciando Pesquisa Local por Inserção
