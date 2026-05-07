@@ -1,33 +1,36 @@
-2026-05-01 12:01:28,297 - INFO - Iniciando algoritmo Greedy para Mochila
-2026-05-01 12:01:28,297 - INFO - Itens ordenados por razão valor/peso.
-2026-05-01 12:01:28,297 - INFO - Analisando item: Smartwatch (Peso: 2)
-2026-05-01 12:01:28,600 - INFO - Item Smartwatch ADICIONADO.
-2026-05-01 12:01:28,600 - INFO - Analisando item: Disco Externo (Peso: 2)
-2026-05-01 12:01:28,905 - INFO - Item Disco Externo ADICIONADO.
-2026-05-01 12:01:28,905 - INFO - Analisando item: Portátil (Peso: 8)
-2026-05-01 12:01:29,211 - INFO - Item Portátil ADICIONADO.
-2026-05-01 12:01:29,211 - INFO - Analisando item: Auriculares (Peso: 1)
-2026-05-01 12:01:29,512 - INFO - Item Auriculares ADICIONADO.
-2026-05-01 12:01:29,512 - INFO - Analisando item: Drone Compacto (Peso: 10)
-2026-05-01 12:01:29,815 - INFO - Item Drone Compacto REJEITADO por falta de espaço.
-2026-05-01 12:01:29,815 - INFO - Analisando item: Tablet (Peso: 5)
-2026-05-01 12:01:30,120 - INFO - Item Tablet REJEITADO por falta de espaço.
-2026-05-01 12:01:30,120 - INFO - Analisando item: Monitor Portátil (Peso: 6)
-2026-05-01 12:01:30,421 - INFO - Item Monitor Portátil REJEITADO por falta de espaço.
-2026-05-01 12:01:30,421 - INFO - Analisando item: Consola Portátil (Peso: 7)
-2026-05-01 12:01:30,724 - INFO - Item Consola Portátil REJEITADO por falta de espaço.
-2026-05-01 12:01:30,724 - INFO - Analisando item: Relógio de Pulso (Peso: 4)
-2026-05-01 12:01:31,029 - INFO - Item Relógio de Pulso REJEITADO por falta de espaço.
-2026-05-01 12:01:31,030 - INFO - Analisando item: Telemóvel (Peso: 3)
-2026-05-01 12:01:31,335 - INFO - Item Telemóvel REJEITADO por falta de espaço.
-2026-05-01 12:01:31,335 - INFO - Analisando item: Câmara Fotográfica (Peso: 6)
-2026-05-01 12:01:31,640 - INFO - Item Câmara Fotográfica REJEITADO por falta de espaço.
-2026-05-01 12:01:31,640 - INFO - Analisando item: Power Bank (Peso: 2)
-2026-05-01 12:01:31,942 - INFO - Item Power Bank ADICIONADO.
-2026-05-01 12:01:31,942 - INFO - Analisando item: Kit Ferramentas (Peso: 5)
-2026-05-01 12:01:32,246 - INFO - Item Kit Ferramentas REJEITADO por falta de espaço.
-2026-05-01 12:01:32,246 - INFO - Analisando item: Coluna Bluetooth (Peso: 3)
-2026-05-01 12:01:32,551 - INFO - Item Coluna Bluetooth REJEITADO por falta de espaço.
-2026-05-01 12:01:32,552 - INFO - Analisando item: Livro Técnico (Peso: 2)
-2026-05-01 12:01:32,857 - INFO - Item Livro Técnico REJEITADO por falta de espaço.
-2026-05-01 12:01:32,857 - INFO - Fim da execução. Valor total: 2300
+2026-05-07 17:21:42,073 - INFO - Iniciando algoritmo Guloso por Razão Valor/Peso
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Smartwatch
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Disco Externo
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Auriculares
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Consola Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Relógio de Pulso
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Tablet
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Drone Compacto
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Telemóvel
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Câmara Fotográfica
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Monitor Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Power Bank
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Kit Ferramentas
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Coluna Bluetooth
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Livro Técnico
+2026-05-07 17:21:42,073 - INFO - Valor final obtido: 2100
+2026-05-07 17:21:42,073 - INFO - Iniciando algoritmo Guloso por Valor Absoluto
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Drone Compacto
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Consola Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Monitor Portátil
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Câmara Fotográfica
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Tablet
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Relógio de Pulso
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Kit Ferramentas
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Smartwatch
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Disco Externo
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Telemóvel
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Coluna Bluetooth
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Power Bank
+2026-05-07 17:21:42,073 - INFO - Item adicionado: Auriculares
+2026-05-07 17:21:42,073 - INFO - Item rejeitado: Livro Técnico
+2026-05-07 17:21:42,073 - INFO - Iniciando Pesquisa Local por Troca (Swap)
+2026-05-07 17:21:42,074 - INFO - Troca realizada: Sai Auriculares | Entra Power Bank
+2026-05-07 17:21:42,074 - INFO - Iniciando Pesquisa Local por Inserção

@@ -1,17 +1,18 @@
-import time
 import logging
 
-# Podes importar as cores do teu ficheiro de utilitários se preferires
 CYAN = '\033[96m'
 RESET = '\033[0m'
 
+
 def greedy_value(itens, capacidade):
-    logging.info("Iniciando algoritmo Greedy por Valor (Amicioso)")
+    logging.info("Iniciando algoritmo Guloso por Valor Absoluto")
     print(f"{CYAN}A iniciar o algoritmo guloso por valor...{RESET}")
 
-    # AQUI ESTÁ A MUDANÇA: Ordenamos apenas pelo 'valor' de forma decrescente
-    itens_ordenados = sorted(itens, key=lambda x: x['valor'], reverse=True)
-    logging.info("Itens ordenados por valor absoluto.")
+    itens_ordenados = sorted(
+        itens,
+        key=lambda item: item['valor'],
+        reverse=True
+    )
 
     mochila = []
     peso_total = 0
@@ -22,8 +23,14 @@ def greedy_value(itens, capacidade):
             mochila.append(item)
             peso_total += item['peso']
             valor_total += item['valor']
-            print(f"{CYAN}[+] Item adicionado: {item['nome']} (Valor: {item['valor']}){RESET}")
+
+            print(
+                f"{CYAN}[+] Item adicionado: {item['nome']} "
+                f"(Valor: {item['valor']}){RESET}"
+            )
+
+            logging.info(f"Item adicionado: {item['nome']}")
         else:
-            logging.info(f"Item {item['nome']} muito pesado para o espaço restante.")
+            logging.info(f"Item rejeitado: {item['nome']}")
 
     return mochila, valor_total
