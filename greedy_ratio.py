@@ -1,12 +1,8 @@
 import logging
 
-CYAN = '\033[96m'
-RESET = '\033[0m'
-
-
 def greedy_knapsack(itens, capacidade):
     logging.info("Iniciando algoritmo Guloso por Razão Valor/Peso")
-    print(f"{CYAN}A iniciar o algoritmo guloso por razão...{RESET}")
+    print(f"A iniciar o algoritmo guloso por razão...")
 
     itens_ordenados = sorted(
         itens,
@@ -23,15 +19,9 @@ def greedy_knapsack(itens, capacidade):
             mochila.append(item)
             peso_atual += item['peso']
             valor_total += item['valor']
-
-            print(
-                f"{CYAN}[+] Item adicionado: {item['nome']} "
-                f"({peso_atual}/{capacidade}){RESET}"
-            )
-
-            logging.info(f"Item adicionado: {item['nome']}")
+            logging.info(f"Item adicionado: {item['id']}")
         else:
-            logging.info(f"Item rejeitado: {item['nome']}")
+            logging.info(f"Item rejeitado: {item['id']}")
 
     logging.info(f"Valor final obtido: {valor_total}")
 

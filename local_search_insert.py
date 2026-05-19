@@ -13,7 +13,7 @@ def local_search_insertion(itens_na_mochila, itens_fora, capacidade_total):
             peso_atual += item['peso']
 
             logging.info(
-                f"Inserção realizada: {item['nome']}"
+                f"Inserção realizada: {item['id']}"
             )
 
     valor_total = sum(item['valor'] for item in solucao_final)

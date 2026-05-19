@@ -41,8 +41,8 @@ def local_search_swap(itens_na_mochila, itens_fora, capacidade_total):
                     valor_atual = novo_valor
 
                     logging.info(
-                        f"Troca realizada: Sai {item_dentro['nome']} | "
-                        f"Entra {item_fora['nome']}"
+                        f"Troca realizada: Sai {item_dentro['id']} | "
+                        f"Entra {item_fora['id']}"
                     )
 
                     melhorou = True
