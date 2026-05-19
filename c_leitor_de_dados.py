@@ -1,4 +1,4 @@
-def carregar_instancia(filepath):
+def carregar_instancia (filepath):
 
     with open(filepath, "r") as f:
         linhas = [l.strip() for l in f.readlines() if l.strip()]

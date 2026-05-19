@@ -1,7 +1,7 @@
 import time
 
-#exibir itens na consola
-def exibir(itens_escolhidos, valor_total):
+#Mostrar itens na consola
+def apresenta_na_consola(itens_escolhidos, valor_total):
 
     print("-" * 40)
     print("Itens na Mochila:")
@@ -17,19 +17,19 @@ def exibir(itens_escolhidos, valor_total):
     print(f"Valor Total Acumulado: {valor_total}")
 
 #Calculo de desvio de solucao otima e solucao encontrada
-def calcular_desvio(so, se):
+def calculo_desvio_so_se(so, se):
     if so == 0:
         return 0
     else:
         return (so - se) / so * 100
 
 #Obter solucao inicial
-def obter_solucao_inicial(greedy, instancia, capacidade):
+def calculo_solucao_inicial(greedy, instancia, capacidade):
     _, si = greedy(instancia, capacidade)
     return si
 
 #Obter a solucao melhorada
-def obter_solucao_final(tabu, instancia, capacidade):
+def calculo_solucao_melhorada(tabu, instancia, capacidade):
     inicio = time.perf_counter()
 
     _, se = tabu(instancia, capacidade)
