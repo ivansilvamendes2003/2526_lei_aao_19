@@ -1,0 +1,18 @@
+\section{Estratégias de aperfeiçoamento}
+
+Apesar da eficácia demonstrada pelo uso de pesquisa local clássica em refinar as soluções para os itens associados ao Problema da Mochila, estas revelam uma grande probabilidade de estagnar os resultados em ótimos locais, uma vez que o algoritmo rejeita alterações que não forneçam uma melhoria imediata, mesmo que, futuramente essa possa ser uma solução ótima válida.
+
+De modo a garantir que se consegue cobrir uma área mais ampla de resultados, desenvolveram-se estratégias de aperfeiçoamento avançadas. Estas metodologias geralmente associadas ao conceito de metaheurísticas, permitem organizar de forma mais estruturada os dados utilizados na pesquisa local. A função principal não é substituir a pesquisa local clássica, mas sim, complementar a sua funcionalidade, uma vez que, permite explorar novas regiões do espaço de soluções e evitar ótimos locais.
+
+De acordo com a conferência internacional árabe de 2025, Sakib et al. \cite{sakib2025} refere que existem vários tipos de mecanismos tal como, a pesquisa tabu (tabu search), a aceitação de perdas (simulated annealing), a evolução genética (genetic algorithm), entre outros, que podem ser utilizados em conjunto com a pesquisa local.
+
+\subsection{Pesquisa Tabu}
+A pesquisa tabu é essencial para impedir que o algoritmo de pesquisa local realize as trocas efetuadas recentemente, obrigando-o a explorar outros pontos que ainda não foram investigados.
+
+\subsection{Aceitação de Perdas}
+A aceitação de perdas permite que o algoritmo efetue uma troca que reduza ligeiramente o valor global de forma controlada para pesquisar caminhos que possam oferecer resultados superiores posteriormente.
+
+\subsection{Evolução Genética}
+A evolução genética é descrita como a incorporação de várias abordagens para garantir novas soluções de forma completamente independente. O funcionamento baseia-se na criação de várias mochilas e no cruzamento de opções de itens entre elas para conseguir obter soluções ótimas.
+
+Estas formas de organização de dados que complementam a pesquisa local ainda que sejam frequentemente associadas às abordagens metaheurísticas, ainda são fundamentais para a resolução eficiente de problemas complexos como o Problema da Mochila.

@@ -1,0 +1,14 @@
+\section{Descrição Geral}
+O Problema da Mochila é um problema clássico de investigação operacional que consiste em selecionar um conjunto de itens, cada um associado a um peso $w_i$ e valor $v_i$, para colocar numa mochila que possui capacidade limitada $W$, de modo a maximizar o valor total dos itens sem exceder o peso máximo suportado. Matematicamente, a variante binária do problema da mochila, está definida da seguinte forma:
+
+\[
+\text{Maximizar}\ \sum_{i=1}^{n} v_i x_i
+\]
+
+\[
+\text{Sujeito a}\ \sum_{i=1}^{n} w_i x_i \le W
+\]
+
+Onde $v_i$ representa o valor do item $i$, $w_i$ o seu peso, $W$ a capacidade máxima da mochila e $x_i \in \{0, 1\}$ indica se o item é selecionado.
+
+Conforme documentado por Martello e Toth \cite{martello1987} em 1987, o problema da mochila é classificado como NP-difícil, não sendo conhecido qualquer algoritmo determinístico em tempo polinomial que o resolva exatamente. Assim, a obtenção de soluções ótimas torna-se computacionalmente impraticável para instâncias de grande dimensão. Embora existam métodos exatos para a resolução destes problemas tal como referido por Dudzinski e Walukiewicz \cite{Dudziski1987}, na sua pesquisa, devido à elevada complexidade exigida no processamento computacional o uso de abordagens heurísticas é compreensível. Consequentemente, foi necessária a criação de novas formas de organização de dados tal como as heurísticas e os algoritmos de aproximação que permitiram obter estimativas razoáveis dos valores de soluções ótimas, em troca de um tempo de resposta mais curto, comparativamente à realização de cálculos computacionalmente exigentes. Este problema clássico continua a ser alvo de investigações recentes como o inquérito realizado na conferência árabe de 2018 em Beirute por Assi et al. \cite{assi2018}.

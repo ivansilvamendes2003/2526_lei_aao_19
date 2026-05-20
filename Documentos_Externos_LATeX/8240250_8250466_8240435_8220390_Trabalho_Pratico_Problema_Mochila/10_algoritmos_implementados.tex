@@ -1,0 +1,86 @@
+\section{Algoritmos Implementados}
+
+Após a análise do Problema da Mochila, revela-se fundamental abordar a componente prática da sua resolução através da implementação computacional de diferentes estratégias algorítmicas.
+Considerando a complexidade associada a este problema de otimização combinatória, foram desenvolvidos recorrendo à programação \textit{Python} diversos algoritmos heurísticos e meta-heurísticos, com vista a explorar abordagens eficientes para a obtenção de soluções de elevada qualidade em tempos computacionais reduzidos.
+
+Assim, este capítulo apresenta a estrutura e o funcionamento dos algoritmos implementados, destacando tanto os métodos heurísticos construtivos, que produzem soluções rápidas com base em critérios definidos, como as técnicas meta-heurísticas, que permitem uma exploração mais abrangente do espaço de soluções com uso de processos de melhoria.
+
+Os seguintes algoritmos foram implementados para permitir a sua análise e comparação, com foco em fatores tal como a qualidade das soluções geradas e o respetivo desempenho computacional, e ainda procuram demonstrar a aplicação prática dos métodos estudados.
+
+\newpage
+\subsection{Heurísticas Gulosas}
+
+\subsubsection{Heurística Gulosa por Razão}
+
+O algoritmo guloso por razão procura selecionar os itens com base na sua relação de valor e peso, resultando em itens que apresentam maior valor e menor ocupação na capacidade total da mochila.
+A aplicação deste algoritmo está ilustrada abaixo (Figura \ref{fig:greedy_ratio}), onde é possível observar, desde a definição da mochila, a ordenação dos itens pela ordem inversa, a iniciação dos valores e ainda o ciclo que vai processar os valores. Dependendo do valor obtido, estes vão ser inseridos, ou não na mochila.
+Este método, revela um custo de processamento computacional baixo, no entanto, os valores obtidos podem não ser as melhores opções combinatórias.
+
+\vspace{5pt}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/custom_implementations/greedy_ratio.png}
+    \caption{Implementação de heurística gulosa por razão em \textit{Python}.}
+    \label{fig:greedy_ratio}
+\end{figure}
+
+\newpage
+\subsubsection{Heurística Gulosa por Valor}
+
+O algoritmo guloso por valor…
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/custom_implementations/greedy_value.png}
+    \caption{Implementação de heurística gulosa por valor em \textit{Python}.}
+    \label{fig:greedy_value}
+\end{figure}
+
+\newpage
+\subsection{Heurísticas de Pesquisa Local}
+
+\subsubsection{Heurística de Pesquisa Local de Inserção}
+
+A heurística de
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/custom_implementations/local_search_insert.png}
+    \caption{Implementação de heurística de pesquisa local de inserção em \textit{Python}.}
+    \label{fig:local_search_insert}
+\end{figure}
+
+\newpage
+\subsubsection{Heurística de Pesquisa Local de Troca}
+
+A heurística de troca…
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/custom_implementations/local_search_swap.png}
+    \caption{Implementação de heurística de pesquisa local de troca em \textit{Python}.}
+    \label{fig:local_search_swap}
+\end{figure}
+
+\newpage
+\subsection{Meta heurística de Pesquisa Tabu}
+
+A meta heurística…
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}[t]{0.5\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/custom_implementations/tabu_search_1.png}
+    \end{subfigure}
+    \begin{subfigure}[t]{0.5\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/custom_implementations/tabu_search_2.png}
+    \end{subfigure}
+
+    \caption{Implementação de heurística de pesquisa local de inserção em \textit{Python}.}
+    \label{fig:tabu_search}
+\end{figure}
+

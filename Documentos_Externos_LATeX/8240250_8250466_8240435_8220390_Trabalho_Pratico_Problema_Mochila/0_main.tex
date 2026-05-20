@@ -1,0 +1,159 @@
+\documentclass[12pt, a4paper, twoside]{article}
+
+\usepackage[portuguese]{babel}
+\addto\captionsportuguese{
+  \renewcommand{\contentsname}{Índice}
+}
+\addto\captionsportuguese{
+  \renewcommand{\listfigurename}{Índice de Figuras}
+}
+\addto\captionsportuguese{
+  \renewcommand{\listtablename}{Índice de Tabelas}
+}
+\addto\captionsportuguese{
+  \renewcommand{\refname}{Bibliografia}
+}
+
+\usepackage{geometry}
+\geometry{
+    a4paper,
+    margin=2.54cm,
+    %bindingoffset=1cm === Encadernacao removida
+}
+
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{etoolbox}
+\AtBeginEnvironment{thebibliography}{
+  \normalfont
+  \fontfamily{lmr}\selectfont
+}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{ragged2e}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{indentfirst}
+\usepackage[protrusion=false, expansion=false]{microtype}
+
+\emergencystretch=1.5em
+
+\usepackage{fontspec}
+
+\newfontfamily\PortoSans[
+    Path = fonts/,
+    UprightFont = PortoSans-Regular.otf,
+    BoldFont = PortoSans-Bold.otf,
+    ItalicFont = PortoSans-RegularItalic.otf,
+    BoldItalicFont = PortoSans-BoldItalic.otf
+]{PortoSans}
+
+\newfontfamily\PortoSerif[
+    Path = fonts/,
+    UprightFont = PortoSerif-Regular.otf,
+    BoldFont = PortoSerif-Bold.otf,
+    ItalicFont = PortoSerif-RegularItalic.otf,
+    BoldItalicFont = PortoSerif-BoldItalic.otf
+]{PortoSerif}
+
+\setmainfont{PortoSerif}[
+    Path = fonts/,
+    UprightFont = PortoSerif-Regular.otf,
+    BoldFont = PortoSerif-Bold.otf,
+    ItalicFont = PortoSerif-RegularItalic.otf,
+    BoldItalicFont = PortoSerif-BoldItalic.otf,
+    Ligatures=TeX
+]
+
+\newcolumntype{Y}{>{\Centering\arraybackslash}X}
+\renewcommand{\arraystretch}{1.5}
+\setlength{\tabcolsep}{0.2cm}
+
+\setlength{\parindent}{0.5cm}
+\linespread{1.5}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \fancyfoot[R]{\thepage}
+    \renewcommand{\headrulewidth}{0pt}
+    \renewcommand{\footrulewidth}{0pt}
+}
+
+\titleformat{\section}
+  {\PortoSans\bfseries\Large}{\thesection.}{0.5em}{}
+
+\titleformat{\subsection}
+  {\PortoSans\bfseries\large}{\thesubsection.}{0.5em}{}
+
+\titleformat{\subsubsection}
+  {\PortoSans\bfseries\normalsize}{\thesubsubsection.}{0.5em}{}
+
+\usepackage{nextpage}
+\let\oldsection\section
+\renewcommand{\section}{\cleartooddpage\oldsection}
+
+\begin{document}
+
+% CAPA
+\input{01_capa.tex}
+
+% INDEXES
+\tableofcontents
+\newpage
+\listoffigures
+\newpage
+\listoftables
+\newpage
+
+\setcounter{secnumdepth}{3}
+
+\input{02_abstract.tex}
+\newpage
+\input{03_siglas.tex}
+\newpage
+\input{04_glossario.tex}
+\newpage
+\input{05_introducao.tex}
+\newpage
+\input{06_descricao_geral.tex}
+\newpage
+\input{07_heuristicas.tex}
+\newpage
+\input{08_pesquisa_local.tex}
+\newpage
+\input{09_metaheuristicas.tex}
+\newpage
+\input{10_algoritmos_implementados.tex}
+\newpage
+\input{11_ambiente_testes.tex}
+\newpage
+\input{12_resultados.tex}
+\newpage
+\input{13_discussao.tex}
+\newpage
+\input{14_consideracoes_finais.tex}
+\newpage
+
+\raggedright
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\newpage
+\input{15_apendix.tex}
+\newpage
+\input{16_annex.tex}
+
+\end{document}
