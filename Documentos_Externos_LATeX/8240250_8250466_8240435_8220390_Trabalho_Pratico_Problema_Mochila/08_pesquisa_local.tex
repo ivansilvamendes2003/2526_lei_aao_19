@@ -1,0 +1,13 @@
+\section{Melhorias com pesquisa local}
+
+Apesar da metodologia utilizada pelas técnicas do algoritmo guloso (greedy) ser capaz de fornecer soluções iniciais rapidamente, as decisões são geralmente definitivas, o que frequentemente apresenta soluções não ótimas, uma vez que os itens que já se encontravam inseridos não foram reavaliados na inserção de um novo item. Assim, com o objetivo de contornar esta limitação dos algoritmos gulosos surgiu a pesquisa local que refina os itens que já se encontram na mochila através de trocas sucessivas.
+
+Os procedimentos para esta melhoria foram documentados por Martello e Toth \cite{martello1987} em duas etapas intercaladas.
+
+\subsection{Fase de Inserção}
+Na fase de inserção o algoritmo verifica todos os itens que são compatíveis com o espaço disponível ainda na mochila, de modo a preencher o máximo possível.
+
+\subsection{Fase de Remoção}
+Quando a mochila fica sem espaço, este algoritmo verifica os itens que se encontram na mochila e remove o item cuja contribuição marginal para o valor total seja mínima. Por fim, voltam a ser analisados os itens externos de modo a concluir combinações onde o valor dos novos itens seja superior ao item anteriormente removido.
+
+As trocas de itens são realizadas de forma recursiva até que não existam mais soluções ou que a solução existente seja considerada com menor qualidade. Neste momento o algoritmo termina e a solução final é considerada a solução ótima aproximada.

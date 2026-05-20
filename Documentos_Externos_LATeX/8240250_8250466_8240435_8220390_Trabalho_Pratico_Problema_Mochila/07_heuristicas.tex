@@ -1,0 +1,25 @@
+\section{Abordagens Iniciais}
+
+Uma das primeiras contribuições iniciais para a criação de heurísticas sobre o Problema da Mochila nasce em 1975 com a investigação de Sahni \cite{sahni1975}, que introduziu o conceito de $\varepsilon$-approximate algorithms que permitiram calcular soluções aproximadas em relação à solução ótima.
+Embora não sejam exatas, asseguram estar entre uma variação de erro máximo previamente definido. Para que o algoritmo seja considerado um $\varepsilon$-aproximado deve cumprir duas condições:
+
+\subsection*{Qualidade da Solução}
+A solução descoberta $\hat{V}$ deve estar a uma distância relativa máxima $\varepsilon$ da solução ótima $V^\ast$.
+\[
+\left|\frac{V^\ast - \hat{V}}{V^\ast}\right| \le \varepsilon
+\]
+Onde $V^\ast$ representa o valor ótimo e $0 < \varepsilon < 1$ define o erro relativo máximo admissível.
+
+\subsection*{Eficiência Computacional}
+O algoritmo possui complexidade polinomial dependendo do tamanho de itens. Os algoritmos propostos por Sahni \cite{sahni1975}, revelam-se de preenchimento por densidade com exploração exaustiva, limitada por um parâmetro $(k)$ e de combinações iniciais baixas.
+
+\subsection*{$\varepsilon$-Approx}
+Inicialmente, os itens são ordenados por densidade $\frac{v_i}{w_i}$, em ordem decrescente, onde $v_i$ corresponde ao valor do item e $w_i$ ao seu peso.
+
+Para cada combinação $I$ de itens com $|I| \le k$ e $\sum_{i \in I} w_i \le W$, calcula-se o valor parcial $V_I = \sum_{i \in I} v_i$ e preenche-se o espaço restante da mochila com itens de maior densidade. O maior valor obtido é selecionado como uma solução aproximada. Importa referir que esta mecânica de ordenação dos itens pelo rácio de valor/peso e o seu preenchimento sequencial constitui a base da heurística gulosa (greedy algorithm).
+
+Por fim, é ainda descrito na sua pesquisa que a utilização de valores baixos de $(k)$, tipicamente mais próximos de zero, se revelam um bom equilíbrio entre a qualidade da solução e o custo computacional \cite{sahni1975}.
+
+Ainda é importante realçar que a estratégia de ordenação por densidade de valor/peso que serve de base para a heurística gulosa (greedy) apresentada anteriormente, foi fundamentada por George Dantzig \cite{dantzig1957} na sua pesquisa em 1957 onde refere que este é um método computacionalmente eficiente.
+
+Além disso, os autores Kholi e Krishnamurti \cite{kohli1992}, defenderam em 1992 que o desempenho das heurísticas em casos moderados, como o uso em problemas como o da mochila binária se mostram eficazes na obtenção de soluções rápidas aproximadas.

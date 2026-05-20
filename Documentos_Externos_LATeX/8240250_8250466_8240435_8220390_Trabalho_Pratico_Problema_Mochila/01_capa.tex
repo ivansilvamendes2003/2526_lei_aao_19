@@ -1,0 +1,75 @@
+% LTeX: enabled=false
+
+% 1. Configuração de Margens
+\newgeometry{top=0cm, left=2.54cm, right=2.54cm, bottom=2.54cm, bindingoffset=0pt}
+\thispagestyle{empty}
+\setlength{\tabcolsep}{0pt} 
+
+\noindent
+\begin{center}
+% Ajustada a terceira coluna de 8.30cm para 8.25cm para eliminar definitivamente o Overfull \hbox
+\begin{tabularx}{\textwidth}{p{1.54cm}p{0.32cm}p{8.25cm}X}
+    \rule{0pt}{0.04cm} & & & \tabularnewline
+    
+   % Linha 2 – Bloco ESCOLA com espaçamentos mantidos e alinhado
+    \multicolumn{3}{p{10.11cm}}{
+        \raggedright
+        {\PortoSans\fontsize{8}{9}\selectfont
+        \textbf{ESCOLA}\\[-5pt]
+        \textbf{SUPERIOR}\\[-5pt]
+        \textbf{DE TECNOLOGIA}\\[-5pt]
+        \textbf{E GESTÃO}\\[2pt]
+        POLITÉCNICO\\[-10pt]
+        DO PORTO} \vspace{40pt}
+    } &
+    \centering\vspace{5pt}\includegraphics[width=4cm]{logos/p.porto.png} \tabularnewline
+    
+    % Linha 3 - Reestruturação Total Sem Colunas para Matar o Overfull
+    \rule{0pt}{20pt} & 
+    \multicolumn{3}{p{15.49cm}@{}}{ % Junta as 3 colunas restantes numa só livre de erros
+        \vspace{-20pt} % Ajusta a altura geral do bloco
+        % --- O L GIGANTE ---
+        \raisebox{10pt}{% Sobe ou desce o L (muda para 6pt, 8pt, etc., até ficar perfeito)
+            {\PortoSans\fontsize{20}{20}\selectfont \textbf{L}}
+        }%
+        \hspace{15pt}% Espaço horizontal exato entre o L e o texto da direita
+        % --- O TEXTO DA DIREITA ---
+        \begin{minipage}[b]{13.5cm} % Alinha a base do texto com o L
+            \raggedright
+            {\PortoSans\fontsize{7}{8}\selectfont \textbf{LICENCIATURA}}\\[-5pt]
+            {\PortoSans\fontsize{7}{8}\selectfont Engenharia Informática}
+        \end{minipage}
+        \vspace{15pt} % Espaço para a linha de baixo não colar
+    } \tabularnewline
+
+    % Linha 4 
+        % Linha 4 
+    \multicolumn{4}{@{}p{15.81cm}@{}}{
+        \vspace{10pt}
+        {\hspace{48pt} \PortoSerif\fontsize{20}{20}\selectfont \textbf{Trabalho Prático - Problema da Mochila} \par}
+        \vspace{30pt}
+        
+        \hspace{2.04cm} 
+        \begin{minipage}{13cm}
+            \raggedright
+            {\PortoSans\fontsize{16}{16}\selectfont \textbf{Designação do Grupo:}}\par\vspace{10pt}
+            {\PortoSans\fontsize{12}{12}\selectfont
+            (8240250) Carlos Francisco Fernandes Pires \newline
+            (8250466) Gonçalo Magalhães Ribeiro \newline
+            (8240435) Tiago Bastos Teixeira \newline
+            (8220390) Ivan Cristiano Silva Mendes\par}
+        \end{minipage}
+        \par\vspace{75pt}
+
+        {\centering \PortoSerif\fontsize{12}{12}\selectfont 2025/2026 \par}
+        \vspace{15pt}
+    } \tabularnewline
+\end{tabularx}
+\end{center}
+
+% Imagem – ajuste apenas este valor se quiser subir/descer
+\vspace*{0.5cm}
+\noindent\hspace*{-2.54cm}\includegraphics[width=12cm]{logos/circle_report.png}
+
+\restoregeometry
+\clearpage

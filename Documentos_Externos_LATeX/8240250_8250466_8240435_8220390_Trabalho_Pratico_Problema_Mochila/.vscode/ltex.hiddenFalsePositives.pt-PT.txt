@@ -1,0 +1,4 @@
+{"rule":"MORFOLOGIK_RULE_PT_PT","sentence":"^\\Q[ Path = fonts/, UprightFont = PortoSans-Regular.otf, BoldFont = PortoSans-Bold.otf, ItalicFont = PortoSans-RegularItalic.otf, BoldItalicFont = PortoSans-BoldItalic.otf ]PortoSans\\E$"}
+{"rule":"MORFOLOGIK_RULE_PT_PT","sentence":"^\\Q[ Path = fonts/, UprightFont = PortoSerif-Regular.otf, BoldFont = PortoSerif-Bold.otf, ItalicFont = PortoSerif-RegularItalic.otf, BoldItalicFont = PortoSerif-BoldItalic.otf ]PortoSerif\\E$"}
+{"rule":"MORFOLOGIK_RULE_PT_PT","sentence":"^\\Qplain [R]\\E$"}
+{"rule":"PT_WORDINESS_REPLACE_COM_VISTA_A","sentence":"^\\QConsiderando a complexidade associada a este problema de otimização combinatória, foram desenvolvidos recorrendo à programação Python diversos algoritmos heurísticos e meta-heurísticos, com vista a explorar abordagens eficientes para a obtenção de soluções de elevada qualidade em tempos computacionais reduzidos.\\E$"}
