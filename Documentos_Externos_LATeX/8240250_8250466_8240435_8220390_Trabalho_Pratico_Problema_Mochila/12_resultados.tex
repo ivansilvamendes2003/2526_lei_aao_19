@@ -1,10 +1,16 @@
 \section{Resultados}
+Os resultados obtidos para as diferentes instâncias de teste são apresentados na Tabela \ref{tab:resultados}.
 
+De forma geral, observa-se que as soluções obtidas pelas heurísticas implementadas apresentam valores muito próximos das soluções ótimas conhecidas, com desvios percentuais reduzidos na maioria dos casos.
+
+Em particular, algumas instâncias apresentam desvio praticamente nulo, o que demonstra a eficácia da combinação entre heurísticas gulosas, pesquisa local e metaheurística de pesquisa tabu.
+
+No que diz respeito ao tempo de execução, verifica-se que a maioria das instâncias é resolvida em tempos inferiores a um segundo, embora algumas apresentem tempos superiores devido ao aumento da complexidade na fase de pesquisa tabu.
 
 \begin{table}[H]
 \centering
 \caption{Resultados obtidos para as instâncias de teste}
-
+\label{tab:resultados}
 \begin{tabularx}{\textwidth}{lrrrrr}
 \toprule
 Instância & SO & SI & SE & Desvio (\%) & Tempo (s) \\

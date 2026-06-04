@@ -1,9 +1,20 @@
 \section{Algoritmos Implementados}
 
-Após a análise do Problema da Mochila, foi desenvolvida uma componente prática baseada na implementação de diferentes estratégias algorítmicas em linguagem Python.
+Após a análise do Problema da Mochila Binária, foi desenvolvida uma componente prática baseada na implementação de diferentes estratégias algorítmicas em linguagem Python. A arquitetura do código foi desenhada de forma modular, permitindo o isolamento das lógicas de construção, melhoria e metaheurística.
 
-Tendo em consideração a natureza combinatória e a complexidade computacional do problema, foram implementadas heurísticas construtivas, métodos de pesquisa local e uma metaheurística baseada em pesquisa tabu, com o objetivo de obter soluções de boa qualidade em tempo computacional reduzido.
+O fluxo de execução foi estruturado de forma progressiva, dividindo-se em três etapas fundamentais:
 
-Este capítulo descreve de forma estruturada os algoritmos implementados, evidenciando os princípios de funcionamento de cada abordagem e o seu papel no processo de melhoria progressiva das soluções, desde a construção inicial até à otimização final.
+\subsection{Heurísticas Construtivas (Fase Inicial)}
+A componente inicial do código é responsável por gerar uma solução de partida de forma célere. Foram implementadas duas abordagens independentes: uma baseada exclusivamente no valor absoluto dos itens e outra baseada no rácio valor/peso (densidade). O algoritmo ordena os itens de forma decrescente segundo o critério escolhido e introduz sequencialmente cada item na mochila, desde que a capacidade máxima não seja excedida. A rotina de execução compara ambas as soluções geradas e seleciona automaticamente a que apresentar o maior valor total, servindo esta de base para os passos seguintes.
 
-Os algoritmos foram organizados em três grupos principais: heurísticas gulosas, heurísticas de pesquisa local e metaheurísticas.
+\subsection{Pesquisa Local (Fase de Refinamento)}
+A solução obtida na fase construtiva é de seguida submetida a um processo de otimização local, dividido em dois mecanismos de vizinhança encadeados:
+\begin{itemize}
+    \item \textbf{Inserção:} O código itera sobre os itens não alocados e verifica se algum ainda pode ser integrado diretamente no espaço residual da mochila.
+    \item \textbf{Remoção e Substituição:} Caso a mochila esteja preenchida, o algoritmo testa combinações cruzadas entre os itens presentes na mochila e os itens externos. Assim que o programa identifica uma troca válida (que respeite o limite de capacidade e resulte num aumento imediato do valor global), a substituição é imediatamente efetivada (numa abordagem de primeira melhoria), reiniciando-se a pesquisa.
+\end{itemize}
+Este ciclo repete-se de forma recursiva até que não se verifiquem mais melhorias, resultando num ótimo local.
+
+\subsection{Pesquisa Tabu (Fase Global)}
+Para evitar que o algoritmo fique retido no ótimo local obtido na fase de pesquisa local, o código ativa a metaheurística de Pesquisa Tabu. Esta componente explora a vizinhança aceitando movimentos que podem não melhorar imediatamente a solução global, permitindo assim escapar de zonas de estagnação.
+O algoritmo utiliza uma estrutura de memória de curto prazo (a lista tabu, gerida segundo uma política \textit{First-In, First-Out}) que regista os identificadores dos itens recentemente removidos. As movimentações registadas nesta lista ficam temporariamente proibidas de ser revertidas, forçando o programa a explorar regiões totalmente inéditas do espaço de soluções ao longo das iterações estipuladas, retendo em memória a melhor solução global encontrada em todo o processo.
