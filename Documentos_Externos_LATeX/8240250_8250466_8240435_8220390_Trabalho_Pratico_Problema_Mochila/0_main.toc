@@ -1,24 +1,24 @@
 \babel@toc {portuguese}{}\relax 
-\contentsline {section}{\numberline {1}Introdução}{15}{}%
-\contentsline {subsection}{\numberline {1.1}Contextualização}{15}{}%
-\contentsline {subsection}{\numberline {1.2}Apresentação do Caso de Estudo}{15}{}%
-\contentsline {subsection}{\numberline {1.3}Motivação e Objetivos}{16}{}%
-\contentsline {subsection}{\numberline {1.4}Estrutura do Relatório}{16}{}%
-\contentsline {section}{\numberline {2}Descrição Geral}{17}{}%
-\contentsline {section}{\numberline {3}Abordagens Iniciais}{19}{}%
-\contentsline {section}{\numberline {4}Melhorias com pesquisa local}{21}{}%
-\contentsline {subsection}{\numberline {4.1}Fase de Inserção}{21}{}%
-\contentsline {subsection}{\numberline {4.2}Fase de Remoção}{21}{}%
-\contentsline {section}{\numberline {5}Estratégias de aperfeiçoamento}{23}{}%
-\contentsline {subsection}{\numberline {5.1}Pesquisa Tabu}{23}{}%
-\contentsline {subsection}{\numberline {5.2}Aceitação de Perdas}{23}{}%
-\contentsline {subsection}{\numberline {5.3}Evolução Genética}{23}{}%
-\contentsline {section}{\numberline {6}Algoritmos Implementados}{25}{}%
-\contentsline {subsection}{\numberline {6.1}Heurísticas Construtivas (Fase Inicial)}{25}{}%
-\contentsline {subsection}{\numberline {6.2}Pesquisa Local (Fase de Refinamento)}{25}{}%
-\contentsline {subsection}{\numberline {6.3}Pesquisa Tabu (Fase Global)}{26}{}%
-\contentsline {section}{\numberline {7}Ambiente de Testes}{27}{}%
-\contentsline {section}{\numberline {8}Resultados}{29}{}%
-\contentsline {section}{\numberline {9}Análise de dados}{31}{}%
-\contentsline {section}{\numberline {10}Considerações Finais}{33}{}%
-\contentsline {section}{Anexos}{37}{}%
+\contentsline {section}{\numberline {1}Introdução}{1}{}%
+\contentsline {subsection}{\numberline {1.1}Contextualização}{1}{}%
+\contentsline {subsection}{\numberline {1.2}Apresentação do Caso de Estudo}{1}{}%
+\contentsline {subsection}{\numberline {1.3}Motivação e Objetivos}{2}{}%
+\contentsline {subsection}{\numberline {1.4}Estrutura do Relatório}{2}{}%
+\contentsline {section}{\numberline {2}Descrição Geral}{3}{}%
+\contentsline {section}{\numberline {3}Abordagens Iniciais}{5}{}%
+\contentsline {section}{\numberline {4}Melhorias com pesquisa local}{7}{}%
+\contentsline {subsection}{\numberline {4.1}Fase de Inserção}{7}{}%
+\contentsline {subsection}{\numberline {4.2}Fase de Remoção}{7}{}%
+\contentsline {section}{\numberline {5}Estratégias de aperfeiçoamento}{9}{}%
+\contentsline {subsection}{\numberline {5.1}Pesquisa Tabu}{9}{}%
+\contentsline {subsection}{\numberline {5.2}Aceitação de Perdas}{9}{}%
+\contentsline {subsection}{\numberline {5.3}Evolução Genética}{9}{}%
+\contentsline {section}{\numberline {6}Algoritmos Implementados}{11}{}%
+\contentsline {subsection}{\numberline {6.1}Heurísticas Construtivas (Fase Inicial)}{11}{}%
+\contentsline {subsection}{\numberline {6.2}Pesquisa Local (Fase de Refinamento)}{11}{}%
+\contentsline {subsection}{\numberline {6.3}Pesquisa Tabu (Fase Global)}{12}{}%
+\contentsline {section}{\numberline {7}Ambiente de Testes}{13}{}%
+\contentsline {section}{\numberline {8}Resultados}{15}{}%
+\contentsline {section}{\numberline {9}Análise de dados}{17}{}%
+\contentsline {section}{\numberline {10}Considerações Finais}{19}{}%
+\contentsline {section}{Anexos}{23}{}%

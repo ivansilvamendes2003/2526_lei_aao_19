@@ -35,6 +35,7 @@
 \usepackage{booktabs}
 \usepackage{enumitem}
 \usepackage{tabularx}
+\usepackage{siunitx}
 \usepackage{ragged2e}
 \usepackage{xcolor}
 \usepackage{setspace}
@@ -107,25 +108,46 @@
 
 \begin{document}
 
-% CAPA
+% =========================
+% CAPA (sem número)
+% =========================
 \input{01_capa.tex}
-
-% INDEXES
+\thispagestyle{empty}
+\clearpage
+% =========================
+% FRONT MATTER (romano)
+% =========================
+\pagenumbering{roman}
+\setcounter{page}{1}
+\input{02_abstract.tex}
+\thispagestyle{fancy}
+\newpage
+\input{03_siglas.tex}
+\thispagestyle{fancy}
+\newpage
+\input{04_glossario.tex}
+\thispagestyle{fancy}
+\newpage
 \tableofcontents
+\thispagestyle{fancy}
 \newpage
 \listoffigures
+\thispagestyle{fancy}
 \newpage
 \listoftables
+\thispagestyle{fancy}
 \newpage
+% =========================
+% CORPO (árabe)
+% =========================
+\clearpage
+
+\pagenumbering{arabic}
+
+\setcounter{page}{1}
 
 \setcounter{secnumdepth}{3}
 
-\input{02_abstract.tex}
-\newpage
-\input{03_siglas.tex}
-\newpage
-\input{04_glossario.tex}
-\newpage
 \input{05_introducao.tex}
 \newpage
 \input{06_descricao_geral.tex}

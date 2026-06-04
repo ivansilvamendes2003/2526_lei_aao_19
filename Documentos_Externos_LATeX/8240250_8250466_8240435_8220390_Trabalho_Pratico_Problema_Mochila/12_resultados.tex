@@ -7,24 +7,28 @@ Em particular, algumas instâncias apresentam desvio praticamente nulo, o que de
 
 No que diz respeito ao tempo de execução, verifica-se que a maioria das instâncias é resolvida em tempos inferiores a um segundo, embora algumas apresentem tempos superiores devido ao aumento da complexidade na fase de pesquisa tabu.
 
+\small
+\setlength{\tabcolsep}{3pt}
+
 \begin{table}[H]
 \centering
 \caption{Resultados obtidos para as instâncias de teste}
 \label{tab:resultados}
-\begin{tabularx}{\textwidth}{lrrrrr}
+
+\begin{tabular}{lrrrrr}
 \toprule
-Instância & SO & SI & SE & Desvio (\%) & Tempo (s) \\
+\textbf{Instância} & \textbf{SO} & \textbf{SI} & \textbf{SE} & \textbf{Desvio (\%)} & \textbf{Tempo (s)} \\
 \midrule
-n\_1000\_1  & 9999946233 & 9989474576 & 9989474576 & 0.104717 & 0.5975 \\
-n\_1000\_2  & 9999964987 & 9989487566 & 9989487566 & 0.104775 & 0.6114 \\
-n\_1000\_3  & 9999229281 & 9981260200 & 9981260997 & 0.179697 & 3.3419 \\
-n\_1000\_4  & 9999239905 & 9961739503 & 9981272270 & 0.179690 & 3.9249 \\
-n\_1000\_5  & 9999251796 & 9953143439 & 9953143439 & 0.461118 & 0.5702 \\
-n\_1000\_6  & 9996100344 & 9500005906 & 9500005906 & 4.962880 & 0.5661 \\
-n\_1000\_7  & 9996105266 & 9507823943 & 9996105260 & 0.000000 & 0.7990 \\
-n\_1000\_8  & 9996111502 & 9500015680 & 9500015680 & 4.962888 & 0.5613 \\
-n\_1000\_9  & 9980488131 & 9980484517 & 9980485898 & 0.000022 & 7.9202 \\
-n\_1000\_10 & 9980507700 & 9980502348 & 9980504397 & 0.000033 & 6.6977 \\
+n\_1000\_1  & 9999946233 & 9989474576 & 9989474576 & 0.1047 & 0.5975 \\
+n\_1000\_2  & 9999964987 & 9989487566 & 9989487566 & 0.1048 & 0.6114 \\
+n\_1000\_3  & 9999229281 & 9981260200 & 9981260997 & 0.1797 & 3.3419 \\
+n\_1000\_4  & 9999239905 & 9961739503 & 9981272270 & 0.1797 & 3.9249 \\
+n\_1000\_5  & 9999251796 & 9953143439 & 9953143439 & 0.4611 & 0.5702 \\
+n\_1000\_6  & 9996100344 & 9500005906 & 9500005906 & 4.9629 & 0.5661 \\
+n\_1000\_7  & 9996105266 & 9507823943 & 9996105260 & 0.0000 & 0.7990 \\
+n\_1000\_8  & 9996111502 & 9500015680 & 9500015680 & 4.9629 & 0.5613 \\
+n\_1000\_9  & 9980488131 & 9980484517 & 9980485898 & 0.0000 & 7.9202 \\
+n\_1000\_10 & 9980507700 & 9980502348 & 9980504397 & 0.0000 & 6.6977 \\
 \bottomrule
-\end{tabularx}
+\end{tabular}
 \end{table}
