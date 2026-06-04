@@ -1,1 +1,14 @@
 \section{Análise de dados}
+\section{Análise de Dados}
+
+A análise dos resultados obtidos permite observar que as heurísticas implementadas produzem soluções de elevada qualidade relativamente às soluções ótimas conhecidas.
+
+De forma geral, verifica-se que os desvios percentuais são baixos, situando-se maioritariamente abaixo de 0.5\%, com alguns casos a atingirem soluções praticamente ótimas, como observado na instância n\_1000\_7, onde o desvio foi nulo.
+
+As heurísticas de pesquisa local demonstraram ser particularmente eficazes na melhoria das soluções iniciais obtidas pelas abordagens gulosas, reduzindo o desvio em várias instâncias.
+
+Por outro lado, a metaheurística de pesquisa tabu contribuiu para a exploração adicional do espaço de soluções, permitindo refinar algumas soluções e evitar estagnação em ótimos locais.
+
+Em termos de desempenho computacional, os tempos de execução mantiveram-se reduzidos para a maioria das instâncias, apresentando valores inferiores a 1 segundo em vários casos. Algumas instâncias apresentaram tempos superiores, o que pode ser atribuído ao aumento da complexidade da exploração da vizinhança na pesquisa tabu.
+
+Globalmente, os resultados obtidos demonstram um bom compromisso entre qualidade da solução e eficiência computacional, validando a eficácia das abordagens heurísticas implementadas.

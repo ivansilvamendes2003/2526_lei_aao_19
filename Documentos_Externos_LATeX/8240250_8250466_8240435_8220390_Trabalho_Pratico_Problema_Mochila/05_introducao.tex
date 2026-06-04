@@ -1,13 +1,29 @@
 \section{Introdução}
 Este documento foi-nos proposto pela professora doutora Dorabela Regina Chiote Ferreira Gamboa, no âmbito da disciplina de Análise, Algoritmia e Otimização, lecionada no 2.º semestre do ano letivo 2025/2026 na ESTGF — Escola Superior de Tecnologia e Gestão de Felgueiras.
 
-Esta pesquisa bibliográfica pretende apresentar as soluções criadas para tentar resolver o Problema da Mochila ao longo dos anos, através de métodos construtivos, de heurísticas, de pesquisa local e de métodos avançados associados à pesquisa local.
+O presente trabalho tem como objetivo estudar o Problema da Mochila Binária e implementar diferentes abordagens heurísticas e metaheurísticas para a sua resolução. Para além do enquadramento teórico e da revisão bibliográfica, foi desenvolvida uma aplicação em Python que permite executar e comparar diferentes estratégias de otimização.
 
 \subsection{Contextualização}
+O Problema da Mochila (Knapsack Problem) constitui um dos problemas clássicos da área da otimização combinatória e da investigação operacional. A sua formulação consiste na seleção de um subconjunto de itens, cada um caracterizado por um determinado peso e valor, de forma a maximizar o valor total transportado sem exceder a capacidade disponível.
 
+Apesar da simplicidade aparente da sua definição, este problema possui elevada complexidade computacional e surge em diversos contextos reais, incluindo a gestão logística, a alocação de recursos computacionais, o planeamento financeiro, a distribuição de cargas e os sistemas de apoio à decisão.
+
+Devido à dificuldade associada à obtenção de soluções ótimas para instâncias de grande dimensão, têm sido desenvolvidas ao longo das últimas décadas diversas abordagens heurísticas e metaheurísticas capazes de produzir soluções de elevada qualidade em tempos computacionais reduzidos.
 
 \subsection{Apresentação do Caso de Estudo}
+O presente trabalho tem como caso de estudo a resolução do Problema da Mochila Binária através da aplicação de diferentes técnicas heurísticas e metaheurísticas.
+
+Foram disponibilizadas várias instâncias de teste contendo conjuntos de itens com pesos e valores distintos, bem como a capacidade máxima da mochila. O objetivo consistiu em desenvolver e comparar diferentes estratégias de resolução, avaliando a qualidade das soluções obtidas relativamente aos valores ótimos conhecidos para cada instância.
+
+A abordagem adotada baseou-se na implementação de heurísticas construtivas para obtenção de soluções iniciais, seguidas de mecanismos de melhoria local e de uma metaheurística de pesquisa tabu destinada a explorar regiões adicionais do espaço de soluções.
 
 \subsection{Motivação e Objetivos}
+O principal objetivo deste trabalho consiste em analisar o desempenho de diferentes técnicas de aproximação aplicadas ao Problema da Mochila Binária, observando o compromisso existente entre qualidade das soluções e tempo de execução.
+
+Pretende-se ainda compreender a influência das heurísticas construtivas na qualidade das soluções iniciais, avaliar a eficácia dos mecanismos de pesquisa local na melhoria dessas soluções e verificar o contributo da pesquisa tabu na exploração de soluções alternativas.
+
+Paralelamente, o desenvolvimento deste projeto permitiu aplicar conceitos relacionados com otimização combinatória, estruturas de dados, algoritmos heurísticos e metaheurísticos recorrendo à linguagem de programação Python.
+
 
 \subsection{Estrutura do Relatório}
+O presente relatório encontra-se organizado em vários capítulos. Inicialmente é apresentada uma descrição geral do Problema da Mochila e do seu enquadramento teórico. Seguidamente são descritas as heurísticas, técnicas de pesquisa local e metaheurísticas estudadas. Posteriormente são apresentados os algoritmos implementados, o ambiente experimental utilizado, os resultados obtidos e respetiva análise. Por fim são apresentadas as conclusões finais e possíveis trabalhos futuros.
