@@ -1,82 +1,82 @@
 import logging
 
 # Definição de heurística de melhoria por pesquisa local de inserção
-def heuristica_de_melhoria_insercao (conteudo_atual_da_mochila, elementos_nao_colocados, capacidade_da_mochila):
+def heuristica_de_melhoria_insercao(conteudo_atual_da_mochila, elementos_nao_colocados, capacidade_mochila):
     logging.info("A iniciar algoritmo melhorado de inserçao de elementos!")
     print("A iniciar algoritmo melhorado de inserçao de elementos!")
 
-    nova_solucao_da_mochila = list(conteudo_atual_da_mochila)  # Guardar os valores antes de modificar
-    elementos_fora_da_mochila = list(elementos_nao_colocados)  # Criar lista de valores nao colocados
+    solucao_melhorada = list(conteudo_atual_da_mochila)  # Guardar os valores antes de modificar
+    itens_fora_da_mochila = list(elementos_nao_colocados)  # Criar lista de valores nao colocados
 
-    peso_depois_da_melhora = sum(elemento['peso'] for elemento in nova_solucao_da_mochila)
-    valor_depois_da_melhora = sum(elemento['valor'] for elemento in nova_solucao_da_mochila)
+    peso_solucao_melhorada = sum(item['peso'] for item in solucao_melhorada)
+    valor_solucao_melhorada = sum(item['valor'] for item in solucao_melhorada)
 
-    ha_melhoria = True  # Permite o início de ciclo while enquanto for verdade
+    existe_melhoria = True  # Permite o início de ciclo while enquanto for verdade
 
-    while ha_melhoria:
-        ha_melhoria = False  # Termina o ciclo assim que a condição deixe de ser verdadeira
+    while existe_melhoria:
+        existe_melhoria = False  # Termina o ciclo assim que a condição deixe de ser verdadeira
 
-        for elemento_de_fora in elementos_fora_da_mochila:
+        for item_candidato in itens_fora_da_mochila:
 
             # Verificar se o elemento cabe na mochila sem alterar nada
-            if peso_depois_da_melhora + elemento_de_fora['peso'] <= capacidade_da_mochila:
+            if peso_solucao_melhorada + item_candidato['peso'] <= capacidade_mochila:
 
-                nova_solucao_da_mochila.append(elemento_de_fora)
-                peso_depois_da_melhora += elemento_de_fora['peso']
-                valor_depois_da_melhora += elemento_de_fora['valor']
-                elementos_fora_da_mochila.remove(elemento_de_fora)
+                solucao_melhorada.append(item_candidato)
+                peso_solucao_melhorada += item_candidato['peso']
+                valor_solucao_melhorada += item_candidato['valor']
+                itens_fora_da_mochila.remove(item_candidato)
 
-                logging.info(f"O elemento: {elemento_de_fora['id']} foi adicionado no espaço existente da mochila com sucesso.")
-                ha_melhoria = True
+                logging.info(f"O elemento: {item_candidato['id']} foi adicionado no espaço existente da mochila com sucesso.")
+                existe_melhoria = True
                 break  # Reinicia o ciclo
 
-        if ha_melhoria:
+        if existe_melhoria:
             break
 
-    return nova_solucao_da_mochila, valor_depois_da_melhora
+    return solucao_melhorada, valor_solucao_melhorada
 
 
 # Definição de heurística de melhoria por pesquisa local de troca
-def heuristica_de_melhoria_troca (conteudo_atual_da_mochila, elementos_nao_colocados, capacidade_da_mochila):
+def heuristica_de_melhoria_troca(conteudo_atual_da_mochila, elementos_nao_colocados, capacidade_mochila):
     logging.info("A iniciar algoritmo melhorado de troca de elementos!")
     print("A iniciar algoritmo melhorado de troca de elementos!")
 
-    nova_solucao_da_mochila = list(conteudo_atual_da_mochila)  # Guardar os valores antes de modificar
-    elementos_fora_da_mochila = list(elementos_nao_colocados)  # Criar lista de valores nao colocados
+    solucao_melhorada = list(conteudo_atual_da_mochila)  # Guardar os valores antes de modificar
+    itens_fora_da_mochila = list(elementos_nao_colocados)  # Criar lista de valores nao colocados
 
-    peso_depois_da_melhora = sum(elemento['peso'] for elemento in nova_solucao_da_mochila)
-    valor_depois_da_melhora = sum(elemento['valor'] for elemento in nova_solucao_da_mochila)
+    peso_solucao_melhorada = sum(item['peso'] for item in solucao_melhorada)
+    valor_solucao_melhorada = sum(item['valor'] for item in solucao_melhorada)
 
-    troca_melhorou = True
+    houve_troca_com_melhoria = True
 
-    while troca_melhorou:
-        troca_melhorou = False
+    while houve_troca_com_melhoria:
+        houve_troca_com_melhoria = False
 
-        for i in range(len(nova_solucao_da_mochila)):   # Percorrer os elementos da mochila
-            for j in range(len(elementos_fora_da_mochila)):     # Percorrer os elementos que nao estao na mochila
+        for indice_item_mochila in range(len(solucao_melhorada)):  # Percorrer os elementos da mochila
+            for indice_item_fora in range(len(itens_fora_da_mochila)):  # Percorrer os elementos que nao estao na mochila
 
-                elemento_dentro_da_mochila = nova_solucao_da_mochila[i]
-                elemento_fora_da_mochila_atual = elementos_fora_da_mochila[j]
+                item_removido = solucao_melhorada[indice_item_mochila]
+                item_candidato = itens_fora_da_mochila[indice_item_fora]
 
-                novo_peso = peso_depois_da_melhora - elemento_dentro_da_mochila['peso'] + elemento_fora_da_mochila_atual['peso']
-                novo_valor = valor_depois_da_melhora - elemento_dentro_da_mochila['valor'] + elemento_fora_da_mochila_atual['valor']
+                peso_apos_troca = peso_solucao_melhorada - item_removido['peso'] + item_candidato['peso']
+                valor_apos_troca = valor_solucao_melhorada - item_removido['valor'] + item_candidato['valor']
 
-                if novo_peso <= capacidade_da_mochila and novo_valor > valor_depois_da_melhora:
+                if peso_apos_troca <= capacidade_mochila and valor_apos_troca > valor_solucao_melhorada:
                     # Efetuar a troca real nas posições certas
-                    nova_solucao_da_mochila[i] = elemento_fora_da_mochila_atual
-                    elementos_fora_da_mochila[j] = elemento_dentro_da_mochila
+                    solucao_melhorada[indice_item_mochila] = item_candidato
+                    itens_fora_da_mochila[indice_item_fora] = item_removido
 
                     # Atualizar o estado global
-                    peso_depois_da_melhora = novo_peso
-                    valor_depois_da_melhora = novo_valor
+                    peso_solucao_melhorada = peso_apos_troca
+                    valor_solucao_melhorada = valor_apos_troca
 
                     logging.info(f"Foi realizada uma troca nos elementos da mochila binária!")
-                    logging.info(f"Foi retirado o elemento : {elemento_dentro_da_mochila['id']} | Entrou o elemento {elemento_fora_da_mochila_atual['id']}.")
+                    logging.info(f"Foi retirado o elemento : {item_removido['id']} | Entrou o elemento {item_candidato['id']}.")
 
-                    troca_melhorou = True
+                    houve_troca_com_melhoria = True
                     break  # Atualiza dados apos sair
 
-            if troca_melhorou:
+            if houve_troca_com_melhoria:
                 break  # Recomeca o ciclo while
 
-    return nova_solucao_da_mochila, valor_depois_da_melhora
+    return solucao_melhorada, valor_solucao_melhorada

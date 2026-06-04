@@ -1,80 +1,84 @@
 import logging
 
-def metaheuristica_pesquisa_tabu (
-    conteudo_atual_da_mochila,
+def metaheuristica_pesquisa_tabu(
+    solucao_inicial_mochila,
     elementos_nao_colocados,
-    capacidade_da_mochila,
-    iteracoes=50,
-    tabu_size=5
+    capacidade_mochila,
+    numero_iteracoes=50,
+    tamanho_lista_tabu=5
 ):
 
     logging.info("A iniciar algoritmo metaheurístico de pesquisa tabu!")
     print("A iniciar algoritmo metaheurístico de pesquisa tabu!")
 
-    solucao_atual = list(conteudo_atual_da_mochila)
-    fora = list(elementos_nao_colocados)
+    solucao_atual = list(solucao_inicial_mochila)
+    itens_fora_da_mochila = list(elementos_nao_colocados)
 
-    peso_atual = sum(e['peso'] for e in solucao_atual)
-    valor_atual = sum(e['valor'] for e in solucao_atual)
+    peso_solucao_atual = sum(item['peso'] for item in solucao_atual)
+    valor_solucao_atual = sum(item['valor'] for item in solucao_atual)
 
-    melhor_solucao = list(solucao_atual)
-    melhor_valor = valor_atual
+    melhor_solucao_global = list(solucao_atual)
+    melhor_valor_global = valor_solucao_atual
 
-    tabu_lista = []
+    lista_tabu = []
 
-    for k in range(iteracoes):
+    for numero_iteracao in range(numero_iteracoes):
 
-        melhor_vizinho = None
+        melhor_troca = None
         melhor_valor_vizinho = float('-inf')
         melhor_peso_vizinho = None
-        indices = None
 
         # explorar vizinhança
-        for i in range(len(solucao_atual)):
-            for j in range(len(fora)):
+        for indice_item_mochila in range(len(solucao_atual)):
+            for indice_item_fora in range(len(itens_fora_da_mochila)):
 
-                dentro = solucao_atual[i]
-                fora_item = fora[j]
+                item_atual_mochila = solucao_atual[indice_item_mochila]
+                item_candidato = itens_fora_da_mochila[indice_item_fora]
 
                 # tabu (bloqueia entrada recente)
-                if fora_item['id'] in tabu_lista:
+                if item_candidato['id'] in lista_tabu:
                     continue
 
-                novo_peso = peso_atual - dentro['peso'] + fora_item['peso']
+                peso_apos_troca = peso_solucao_atual - item_atual_mochila['peso'] + item_candidato['peso']
 
-                if novo_peso > capacidade_da_mochila:
+                if peso_apos_troca > capacidade_mochila:
                     continue
 
-                novo_valor = valor_atual - dentro['valor'] + fora_item['valor']
+                valor_apos_troca = valor_solucao_atual - item_atual_mochila['valor'] + item_candidato['valor']
 
-                if novo_valor > melhor_valor_vizinho:
-                    melhor_valor_vizinho = novo_valor
-                    melhor_vizinho = (i, j, dentro, fora_item)
-                    melhor_peso_vizinho = novo_peso
+                if valor_apos_troca > melhor_valor_vizinho:
+                    melhor_valor_vizinho = valor_apos_troca
+                    melhor_troca = (
+                        indice_item_mochila,
+                        indice_item_fora,
+                        item_atual_mochila,
+                        item_candidato
+                    )
+                    melhor_peso_vizinho = peso_apos_troca
 
-        if melhor_vizinho is None:
-            logging.warning(f"Iteração {k}: sem vizinhos viáveis")
+        if melhor_troca is None:
+            logging.warning(f"Iteração {numero_iteracao}: sem vizinhos viáveis")
             break
 
-        i, j, sai, entra = melhor_vizinho
+        indice_item_mochila, indice_item_fora, item_removido, item_adicionado = melhor_troca
 
         # aplicar troca
-        solucao_atual[i] = entra
-        fora[j] = sai
+        solucao_atual[indice_item_mochila] = item_adicionado
+        itens_fora_da_mochila[indice_item_fora] = item_removido
 
-        peso_atual = melhor_peso_vizinho
-        valor_atual = melhor_valor_vizinho
+        peso_solucao_atual = melhor_peso_vizinho
+        valor_solucao_atual = melhor_valor_vizinho
 
         # atualizar tabu (FIFO simples)
-        tabu_lista.append(sai['id'])
-        if len(tabu_lista) > tabu_size:
-            tabu_lista.pop(0)
+        lista_tabu.append(item_removido['id'])
+        if len(lista_tabu) > tamanho_lista_tabu:
+            lista_tabu.pop(0)
 
         # atualizar melhor global
-        if valor_atual > melhor_valor:
-            melhor_valor = valor_atual
-            melhor_solucao = list(solucao_atual)
-            logging.info(f"Iteração {k}: novo melhor global {melhor_valor}")
+        if valor_solucao_atual > melhor_valor_global:
+            melhor_valor_global = valor_solucao_atual
+            melhor_solucao_global = list(solucao_atual)
+            logging.info(f"Iteração {numero_iteracao}: novo melhor global {melhor_valor_global}")
 
-    print(f"Tabu Search terminou. Melhor valor: {melhor_valor}")
-    return melhor_solucao, melhor_valor
+    print(f"Tabu Search terminou. Melhor valor: {melhor_valor_global}")
+    return melhor_solucao_global, melhor_valor_global
